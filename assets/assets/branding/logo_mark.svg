@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#6A1B9A"/>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="none" stroke="#C9A227" stroke-width="3"/>
+  <!-- roof -->
+  <path d="M24 56 L60 26 L96 56" fill="none" stroke="#C9A227" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- bag body -->
+  <path d="M36 54 H84 L80 94 Q79.5 98 75.5 98 H44.5 Q40.5 98 40 94 Z" fill="#FFF8F0"/>
+  <!-- bag handle -->
+  <path d="M49 62 V58 Q49 47 60 47 Q71 47 71 58 V62" fill="none" stroke="#6A1B9A" stroke-width="5" stroke-linecap="round"/>
+  <!-- heart / home warmth -->
+  <path d="M60 89 C52 83 48 79 48 74.5 C48 71 50.8 68.5 54 68.5 C56.5 68.5 58.6 70 60 72 C61.4 70 63.5 68.5 66 68.5 C69.2 68.5 72 71 72 74.5 C72 79 68 83 60 89 Z" fill="#C9A227"/>
+</svg>

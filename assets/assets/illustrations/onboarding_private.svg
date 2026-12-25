@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270">
+  <circle cx="180" cy="132" r="116" fill="#FFFFFF" opacity="0.75"/>
+  <ellipse cx="180" cy="252" rx="120" ry="10" fill="#2D1A12" opacity="0.08"/>
+  <circle cx="180" cy="132" r="96" fill="none" stroke="#25D366" stroke-width="2" stroke-dasharray="4 8" opacity="0.6"/>
+
+  <!-- shield -->
+  <path d="M180 34 L250 60 V122 C250 172 220 206 180 224 C140 206 110 172 110 122 V60 Z" fill="#6A1B9A"/>
+  <path d="M180 34 L250 60 V122 C250 172 220 206 180 224 C140 206 110 172 110 122 V60 Z" fill="none" stroke="#C9A227" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M180 48 L238 70 V122 C238 164 214 192 180 208 Z" fill="#FFFFFF" opacity="0.08"/>
+
+  <!-- lock -->
+  <path d="M162 118 V104 Q162 86 180 86 Q198 86 198 104 V118" fill="none" stroke="#FFF8F0" stroke-width="9" stroke-linecap="round"/>
+  <rect x="150" y="114" width="60" height="50" rx="10" fill="#C9A227"/>
+  <circle cx="180" cy="134" r="7" fill="#2D1A12"/>
+  <rect x="177" y="137" width="6" height="14" rx="3" fill="#2D1A12"/>
+
+  <!-- chip: face optional (person with dashed outline) -->
+  <g>
+    <circle cx="62" cy="86" r="34" fill="#FFFFFF" stroke="#EADFD3" stroke-width="3"/>
+    <circle cx="62" cy="78" r="11" fill="none" stroke="#6A1B9A" stroke-width="3.5" stroke-dasharray="5 4"/>
+    <path d="M44 106 Q62 88 80 106" fill="none" stroke="#6A1B9A" stroke-width="3.5" stroke-dasharray="5 4" stroke-linecap="round"/>
+    <circle cx="88" cy="62" r="11" fill="#25D366"/>
+    <path d="M83 62 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- chip: name optional (badge / name tag) -->
+  <g>
+    <circle cx="298" cy="86" r="34" fill="#FFFFFF" stroke="#EADFD3" stroke-width="3"/>
+    <rect x="276" y="72" width="44" height="30" rx="6" fill="#F3E5F5" stroke="#6A1B9A" stroke-width="3"/>
+    <circle cx="288" cy="85" r="5" fill="#6A1B9A"/>
+    <rect x="297" y="81" width="16" height="4" rx="2" fill="#6A1B9A"/>
+    <rect x="297" y="89" width="11" height="4" rx="2" fill="#C9A227"/>
+    <circle cx="324" cy="62" r="11" fill="#25D366"/>
+    <path d="M319 62 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- chip: address private (house with eye-off) -->
+  <g>
+    <circle cx="300" cy="196" r="34" fill="#FFFFFF" stroke="#EADFD3" stroke-width="3"/>
+    <path d="M280 198 L300 180 L320 198 V214 H280 Z" fill="#FFF3E0" stroke="#6A1B9A" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="295" y="202" width="10" height="12" fill="#C9A227"/>
+    <path d="M276 176 L324 220" stroke="#C62828" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="326" cy="172" r="11" fill="#25D366"/>
+    <path d="M321 172 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- chip: area only (pin) -->
+  <g>
+    <circle cx="60" cy="196" r="34" fill="#FFFFFF" stroke="#EADFD3" stroke-width="3"/>
+    <path d="M60 216 C50 204 45 198 45 190 A15 15 0 0 1 75 190 C75 198 70 204 60 216 Z" fill="#6A1B9A"/>
+    <circle cx="60" cy="190" r="6" fill="#C9A227"/>
+    <ellipse cx="60" cy="218" rx="16" ry="4" fill="none" stroke="#6A1B9A" stroke-width="2" stroke-dasharray="3 3"/>
+  </g>
+</svg>

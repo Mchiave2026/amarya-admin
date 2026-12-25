@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270">
+  <!-- backdrop -->
+  <circle cx="180" cy="140" r="118" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="300" cy="46" r="20" fill="#C9A227" opacity="0.85"/>
+  <path d="M40 64 l6 -14 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 z" fill="#C9A227" opacity="0.6"/>
+  <path d="M318 150 l4 -9 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 z" fill="#6A1B9A" opacity="0.35"/>
+  <!-- little house window behind -->
+  <path d="M150 96 L180 72 L210 96 V128 H150 Z" fill="#EBD8F2"/>
+  <rect x="172" y="104" width="16" height="24" rx="3" fill="#C9A227" opacity="0.7"/>
+  <ellipse cx="180" cy="252" rx="150" ry="12" fill="#2D1A12" opacity="0.08"/>
+
+  <!-- ============ LEFT WOMAN: hijab, holding abaya on hanger ============ -->
+  <!-- abaya on hanger -->
+  <path d="M56 104 q0 -10 8 -10" fill="none" stroke="#6B6B6B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M38 118 L64 104 L90 118" fill="none" stroke="#6B6B6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 116 L82 116 L96 230 Q64 238 32 230 Z" fill="#2D1A12"/>
+  <path d="M46 116 L30 168 L40 170 L52 128 Z" fill="#2D1A12"/>
+  <path d="M82 116 L98 168 L88 170 L76 128 Z" fill="#2D1A12"/>
+  <path d="M64 120 V232" stroke="#C9A227" stroke-width="2.5"/>
+  <path d="M38 222 Q64 229 90 222" fill="none" stroke="#C9A227" stroke-width="2.5"/>
+  <circle cx="64" cy="140" r="2.4" fill="#C9A227"/>
+  <circle cx="64" cy="152" r="2.4" fill="#C9A227"/>
+  <circle cx="64" cy="164" r="2.4" fill="#C9A227"/>
+  <!-- body (teal dress) -->
+  <path d="M104 164 Q128 150 152 164 L166 250 H90 Z" fill="#1F7A6D"/>
+  <!-- hijab drape -->
+  <path d="M100 118 Q128 66 156 118 L160 176 Q128 190 96 176 Z" fill="#8E24AA"/>
+  <!-- face -->
+  <ellipse cx="128" cy="116" rx="19" ry="21" fill="#8D5524"/>
+  <!-- hijab frame over forehead -->
+  <path d="M106 112 Q108 84 128 82 Q148 84 150 112 Q146 96 128 94 Q110 96 106 112 Z" fill="#6A1B9A"/>
+  <circle cx="121" cy="116" r="2.3" fill="#2D1A12"/>
+  <circle cx="135" cy="116" r="2.3" fill="#2D1A12"/>
+  <path d="M120 125 Q128 132 136 125" fill="none" stroke="#2D1A12" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="116" cy="123" r="3" fill="#E57373" opacity="0.45"/>
+  <circle cx="140" cy="123" r="3" fill="#E57373" opacity="0.45"/>
+  <!-- arm reaching to hanger -->
+  <path d="M106 170 Q86 150 72 108" fill="none" stroke="#8E24AA" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="70" cy="104" r="7" fill="#8D5524"/>
+
+  <!-- ============ RIGHT WOMAN: braids, ankara, holding cake ============ -->
+  <!-- braids behind -->
+  <path d="M212 98 Q214 150 208 186" stroke="#1B110D" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M222 104 Q222 150 218 192" stroke="#1B110D" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M266 98 Q264 150 270 186" stroke="#1B110D" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M256 104 Q256 150 260 192" stroke="#1B110D" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <circle cx="208" cy="188" r="4" fill="#C9A227"/>
+  <circle cx="270" cy="188" r="4" fill="#C9A227"/>
+  <!-- body (ankara) -->
+  <path d="M214 166 Q239 152 264 166 L280 250 H198 Z" fill="#E65100"/>
+  <circle cx="226" cy="196" r="7" fill="none" stroke="#FFD54F" stroke-width="3"/>
+  <circle cx="254" cy="210" r="7" fill="none" stroke="#FFD54F" stroke-width="3"/>
+  <circle cx="232" cy="234" r="7" fill="none" stroke="#FFD54F" stroke-width="3"/>
+  <circle cx="262" cy="238" r="5" fill="#1F7A6D"/>
+  <circle cx="214" cy="222" r="5" fill="#1F7A6D"/>
+  <!-- hair top -->
+  <ellipse cx="239" cy="98" rx="31" ry="27" fill="#1B110D"/>
+  <!-- face -->
+  <ellipse cx="239" cy="118" rx="19" ry="21" fill="#6B3E26"/>
+  <path d="M220 108 Q239 90 258 108 Q250 96 239 96 Q228 96 220 108 Z" fill="#1B110D"/>
+  <circle cx="232" cy="118" r="2.3" fill="#1B110D"/>
+  <circle cx="246" cy="118" r="2.3" fill="#1B110D"/>
+  <path d="M231 127 Q239 134 247 127" fill="none" stroke="#1B110D" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="227" cy="125" r="3" fill="#E57373" opacity="0.4"/>
+  <circle cx="251" cy="125" r="3" fill="#E57373" opacity="0.4"/>
+  <circle cx="220" cy="124" r="2.6" fill="#C9A227"/>
+  <circle cx="258" cy="124" r="2.6" fill="#C9A227"/>
+  <g transform="translate(0 32)">
+  <!-- cake -->
+  <rect x="210" y="186" width="58" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="216" y="160" width="46" height="27" rx="6" fill="#F8BBD0"/>
+  <path d="M216 168 q6 6 11.5 0 q6 6 11.5 0 q6 6 11.5 0 q6 6 11.5 0" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <rect x="224" y="142" width="30" height="19" rx="5" fill="#FFF3E0"/>
+  <circle cx="239" cy="138" r="5" fill="#C62828"/>
+  <!-- hands holding cake -->
+  <circle cx="211" cy="186" r="7" fill="#6B3E26"/>
+  <circle cx="267" cy="186" r="7" fill="#6B3E26"/>
+  </g>
+</svg>
